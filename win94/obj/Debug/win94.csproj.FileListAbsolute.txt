@@ -1,0 +1,11 @@
+C:\Users\Kevin\source\repos\win94\win94\bin\Debug\win94.exe.config
+C:\Users\Kevin\source\repos\win94\win94\bin\Debug\win94.exe
+C:\Users\Kevin\source\repos\win94\win94\bin\Debug\win94.pdb
+C:\Users\Kevin\source\repos\win94\win94\obj\Debug\win94.csproj.AssemblyReference.cache
+C:\Users\Kevin\source\repos\win94\win94\obj\Debug\win94.Form1.resources
+C:\Users\Kevin\source\repos\win94\win94\obj\Debug\win94.Properties.Resources.resources
+C:\Users\Kevin\source\repos\win94\win94\obj\Debug\win94.csproj.GenerateResource.cache
+C:\Users\Kevin\source\repos\win94\win94\obj\Debug\win94.csproj.CoreCompileInputs.cache
+C:\Users\Kevin\source\repos\win94\win94\obj\Debug\win94.exe
+C:\Users\Kevin\source\repos\win94\win94\obj\Debug\win94.pdb
+C:\Users\Kevin\source\repos\win94\win94\obj\Debug\win94.exe.config
